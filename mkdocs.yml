@@ -3,7 +3,7 @@ site_name: Using Conditional Profiling Attributes
 theme:
   name: material
 
-  nav:
+nav:
   - Home: index.md
   - Tag Content: tag-content.md
   - Create a ditaval: create-ditaval.md

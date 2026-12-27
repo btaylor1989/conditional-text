@@ -2,3 +2,9 @@ site_name: Prompt Engineering Guide
 
 theme:
   name: material
+
+  nav:
+  - index.md
+  - tag-content.md
+  - create-ditaval.md
+  - config-ditaval.md

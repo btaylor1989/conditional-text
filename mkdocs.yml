@@ -4,7 +4,7 @@ theme:
   name: material
 
   nav:
-  - index.md
-  - tag-content.md
-  - create-ditaval.md
-  - config-ditaval.md
+  - Home: index.md
+  - Tag Content: tag-content.md
+  - Create a ditaval: create-ditaval.md
+  - Configure the ditaval: config-ditaval.md
